@@ -1,93 +1,153 @@
 <!DOCTYPE html>
+
 <html lang="vi">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#100d24" />
-  <title>Ngủ ngon nhé, Killie ✨</title>
-  <style>
-    * { box-sizing: border-box; }
-    html, body { margin: 0; min-height: 100%; }
-    body {
-      min-height: 100vh; overflow: hidden; display: grid; place-items: center;
-      padding: 24px; color: #fff7fb; font-family: Georgia, "Times New Roman", serif;
-      background: radial-gradient(ellipse at 50% 110%, #54345e 0%, #211936 42%, #0b1024 100%);
-    }
-    .stars, .stars::before, .stars::after {
-      position: fixed; inset: 0; content: ""; pointer-events: none;
-      background-image:
-        radial-gradient(2px 2px at 12% 20%, #fff 98%, transparent),
-        radial-gradient(1px 1px at 28% 72%, #fff 98%, transparent),
-        radial-gradient(2px 2px at 73% 18%, #fff 98%, transparent),
-        radial-gradient(1px 1px at 86% 62%, #fff 98%, transparent),
-        radial-gradient(1px 1px at 55% 43%, #fff 98%, transparent),
-        radial-gradient(2px 2px at 42% 12%, #fff 98%, transparent),
-        radial-gradient(1px 1px at 92% 30%, #fff 98%, transparent);
-      background-size: 330px 270px; opacity: .65; animation: twinkle 5s ease-in-out infinite alternate;
-    }
-    .stars::before { transform: translate(45px, 80px) scale(1.2); opacity: .4; animation-delay: -2s; }
-    .stars::after { transform: translate(-30px, -50px) scale(.8); opacity: .35; animation-delay: -3s; }
-    @keyframes twinkle { from { opacity: .2; } to { opacity: .8; } }
-    .moon {
-      position: fixed; top: 9%; right: 12%; width: 76px; height: 76px; border-radius: 50%;
-      background: #fff0c9; box-shadow: 0 0 35px #ffe8b477, 0 0 90px #ffe8b433;
-    }
-    .moon::after {
-      content: ""; position: absolute; top: -9px; left: 21px; width: 76px; height: 76px;
-      border-radius: 50%; background: #111329;
-    }
-    .card {
-      position: relative; z-index: 1; width: min(620px, 100%); padding: 48px 34px;
-      text-align: center; border: 1px solid #ffffff27; border-radius: 28px;
-      background: linear-gradient(145deg, #ffffff15, #ffffff08);
-      box-shadow: 0 24px 90px #05041180; backdrop-filter: blur(12px);
-      animation: appear 1.2s ease both;
-    }
-    @keyframes appear { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
-    .eyebrow { color: #f6c9dc; letter-spacing: .22em; text-transform: uppercase; font: 11px Arial, sans-serif; }
-    h1 { margin: 18px 0 14px; font-size: clamp(38px, 8vw, 62px); font-weight: 400; line-height: 1.08; }
-    h1 span { color: #ffc8dd; font-style: italic; }
-    .heart { display: inline-block; color: #ff9fbe; animation: beat 1.4s ease-in-out infinite; }
-    @keyframes beat { 50% { transform: scale(1.22); } }
-    .message { max-width: 440px; margin: 0 auto; color: #f3eaf2; font-size: 18px; line-height: 1.8; }
-    .wish { margin-top: 24px; color: #f8c8db; font-size: 16px; font-style: italic; }
-    button {
-      margin-top: 30px; border: 1px solid #ffd3e4aa; border-radius: 999px;
-      padding: 13px 23px; color: #24162d; background: #ffd7e6; cursor: pointer;
-      font: 600 14px Arial, sans-serif; transition: transform .2s, box-shadow .2s;
-    }
-    button:hover { transform: translateY(-2px); box-shadow: 0 8px 28px #ffb8d555; }
-    .secret { min-height: 28px; margin-top: 18px; color: #ffe4ee; font-size: 15px; }
-    footer { margin-top: 30px; color: #c9b8d1; font: 11px Arial, sans-serif; letter-spacing: .08em; }
-    .sparkle { position: fixed; color: #ffe7b8; font-size: 18px; animation: float 7s ease-in-out infinite; opacity: .7; }
-    .s1 { left: 13%; top: 28%; } .s2 { right: 17%; bottom: 20%; animation-delay: -3s; }
-    @keyframes float { 50% { transform: translateY(-18px) rotate(18deg); opacity: 1; } }
-    @media (max-width: 480px) { .card { padding: 40px 23px; } .moon { width: 55px; height: 55px; top: 6%; right: 9%; } .moon::after { width: 55px; height: 55px; left: 16px; top: -7px; } }
-  </style>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Good night, Killie</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+body{
+
+ margin:0;min-height:100vh;display:grid;place-items:center;
+
+ padding:24px;color:#f1f0f5;font-family:Georgia,serif;
+
+ background:radial-gradient(ellipse at bottom,#343b58,#1b2135 55%,#0c111d);
+
+}
+
+.stars{position:fixed;inset:0;pointer-events:none;
+
+ background-image:radial-gradient(2px 2px at 15% 20%,white,transparent),
+
+ radial-gradient(1px 1px at 70% 35%,white,transparent),
+
+ radial-gradient(2px 2px at 40% 75%,white,transparent),
+
+ radial-gradient(1px 1px at 85% 80%,white,transparent);
+
+ background-size:250px 250px;animation:twinkle 4s infinite alternate}
+
+@keyframes twinkle{to{opacity:.3}}
+
+.moon{position:fixed;top:9%;right:12%;width:65px;height:65px;
+
+ border-radius:50%;background:#e8e6d9;box-shadow:0 0 30px #fff3}
+
+.card{position:relative;width:min(590px,100%);padding:42px 25px;
+
+ text-align:center;border:1px solid #ffffff25;border-radius:24px;
+
+ background:#ffffff10;backdrop-filter:blur(12px)}
+
+h1{font-size:48px;font-weight:400;line-height:1.2}
+
+h1 span{font-style:italic;color:#cbd3e8}
+
+.message{font-size:17px;line-height:1.9;color:#d9dce6}
+
+.wish{color:#bfc5d7;line-height:1.8}
+
+button{margin-top:25px;padding:13px 23px;border-radius:30px;
+
+ border:1px solid #cbd1e277;background:#ffffff12;color:white;
+
+ font-size:14px;cursor:pointer}
+
+button:hover{background:#ffffff25}
+
+.secret{max-height:0;overflow:hidden;opacity:0;
+
+ transition:all .6s ease;color:#e3e6ef;line-height:1.9}
+
+.secret.show{max-height:180px;opacity:1;margin-top:22px}
+
+footer{margin-top:30px;color:#929bb3;font:11px Arial;letter-spacing:2px}
+
+</style>
+
 </head>
+
 <body>
-  <div class="stars"></div><div class="moon"></div>
-  <div class="sparkle s1">✧</div><div class="sparkle s2">✦</div>
-  <main class="card">
-    <div class="eyebrow">A little note before you sleep</div>
-    <h1>Ngủ ngon nhé,<br><span>Killie</span> <span class="heart">♥</span></h1>
-    <p class="message">
-      Mong đêm nay sẽ dịu dàng với em, những muộn phiền hôm nay
-      khép lại thật nhẹ nhàng. Hãy ngủ thật ngon, mơ những giấc mơ
-      thật đẹp và thức dậy với một nụ cười nhé.
-    </p>
-    <p class="wish">Dù ngày mai có thế nào, mong em luôn biết rằng có một người thương em rất nhiều. ♡</p>
-    <button id="surprise">Nhấn vào đây trước khi ngủ ✨</button>
-    <div class="secret" id="secret" aria-live="polite"></div>
-    <footer>GỬI ĐẾN KILLIE, BẰNG TẤT CẢ SỰ DỊU DÀNG</footer>
-  </main>
-  <script>
-    const button = document.getElementById('surprise');
-    const secret = document.getElementById('secret');
-    button.addEventListener('click', () => {
-      secret.textContent = 'Một cái ôm thật chặt và một nụ hôn lên trán. Ngủ ngon, người tớ thương. 💗';
-      button.textContent = 'Thương em nhiều lắm ♥';
-    });
-  </script>
+
+<div class="stars"></div>
+
+<div class="moon"></div>
+
+<main class="card">
+
+ <p style="letter-spacing:3px;color:#b9bfd2;font-size:11px">
+
+ A QUIET NOTE FOR TONIGHT
+
+ </p>
+
+ <h1>Ngủ ngon nhé,<br><span>Killie</span></h1>
+
+ <p class="message">
+
+ Hôm nay chắc cũng dài rồi. Tạm gác công việc
+
+ và những chuyện chưa xong lại nhé.
+
+ Nghỉ ngơi một chút, mong em có một giấc ngủ thật ngon.
+
+ </p>
+
+ <p class="wish">
+
+ Chúc ngày mai của em nhẹ nhàng và có nhiều điều vui.
+
+ </p>
+
+ <button id="secretButton">Có một điều nhỏ muốn nói…</button>
+
+ <div class="secret" id="secret">
+
+ Thật ra, tớ chỉ muốn nhắc em rằng:
+
+ có người luôn mong em có những ngày bình yên.
+
+ <br><i>— Một người đang nghĩ đến em.</i>
+
+ </div>
+
+ <footer>GOOD NIGHT · KILLIE</footer>
+
+</main>
+
+<script>
+
+const button=document.getElementById("secretButton");
+
+const secret=document.getElementById("secret");
+
+button.addEventListener("click",()=>{
+
+ secret.classList.toggle("show");
+
+ if(secret.classList.contains("show")){
+
+  button.textContent="Đóng lời nhắn";
+
+ }else{
+
+  button.textContent="Có một điều nhỏ muốn nói…";
+
+ }
+
+});
+
+</script>
+
 </body>
+
 </html>
